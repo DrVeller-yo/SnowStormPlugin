@@ -1,7 +1,7 @@
 name: SnowStorm
 version: '1.0.0'
 main: com.drveller.snowstorm.SnowStormPlugin
-api-version: '1.21'
+api-version: '26.4.1'
 author: DrVeller
 description: Creates blizzard snow particles around the player.
 
