@@ -1,0 +1,21 @@
+name: SnowStorm
+version: '1.0.0'
+main: com.drveller.snowstorm.SnowStormPlugin
+api-version: '1.21'
+author: DrVeller
+description: Creates blizzard snow particles around the player.
+
+commands:
+  snowstorm:
+    description: Управление метелью.
+    usage: /snowstorm <on|off|toggle|status|reload|set>
+    aliases: [snow, sstorm]
+    permission: snowstorm.use
+
+permissions:
+  snowstorm.use:
+    description: Включать и выключать метель для себя.
+    default: true
+  snowstorm.admin:
+    description: Управлять метелью для других игроков, менять настройки и перезагружать конфиг.
+    default: op
